@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of NotifiInbox",
+  "description": "An intelligent, AI-powered notification hub that prioritizes, summarizes, and helps you manage your digital communications efficiently.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
